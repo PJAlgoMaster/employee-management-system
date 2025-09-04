@@ -1,0 +1,369 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Employee Management System\\EmployeeManagementAPI\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{051C8405-2026-48DB-8FFA-F4D614EB2B4F}|EmployeeManagementAPI\\EmployeeManagementAPI.csproj|d:\\employee management system\\employeemanagementapi\\employeemanagementapi\\models\\attendance.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{051C8405-2026-48DB-8FFA-F4D614EB2B4F}|EmployeeManagementAPI\\EmployeeManagementAPI.csproj|solutionrelative:employeemanagementapi\\models\\attendance.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{051C8405-2026-48DB-8FFA-F4D614EB2B4F}|EmployeeManagementAPI\\EmployeeManagementAPI.csproj|d:\\employee management system\\employeemanagementapi\\employeemanagementapi\\data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{051C8405-2026-48DB-8FFA-F4D614EB2B4F}|EmployeeManagementAPI\\EmployeeManagementAPI.csproj|solutionrelative:employeemanagementapi\\data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{051C8405-2026-48DB-8FFA-F4D614EB2B4F}|EmployeeManagementAPI\\EmployeeManagementAPI.csproj|d:\\employee management system\\employeemanagementapi\\employeemanagementapi\\controllers\\attendancecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{051C8405-2026-48DB-8FFA-F4D614EB2B4F}|EmployeeManagementAPI\\EmployeeManagementAPI.csproj|solutionrelative:employeemanagementapi\\controllers\\attendancecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{051C8405-2026-48DB-8FFA-F4D614EB2B4F}|EmployeeManagementAPI\\EmployeeManagementAPI.csproj|d:\\employee management system\\employeemanagementapi\\employeemanagementapi\\controllers\\reportscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{051C8405-2026-48DB-8FFA-F4D614EB2B4F}|EmployeeManagementAPI\\EmployeeManagementAPI.csproj|solutionrelative:employeemanagementapi\\controllers\\reportscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{051C8405-2026-48DB-8FFA-F4D614EB2B4F}|EmployeeManagementAPI\\EmployeeManagementAPI.csproj|d:\\employee management system\\employeemanagementapi\\employeemanagementapi\\controllers\\analyticscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{051C8405-2026-48DB-8FFA-F4D614EB2B4F}|EmployeeManagementAPI\\EmployeeManagementAPI.csproj|solutionrelative:employeemanagementapi\\controllers\\analyticscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{051C8405-2026-48DB-8FFA-F4D614EB2B4F}|EmployeeManagementAPI\\EmployeeManagementAPI.csproj|d:\\employee management system\\employeemanagementapi\\employeemanagementapi\\models\\employee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{051C8405-2026-48DB-8FFA-F4D614EB2B4F}|EmployeeManagementAPI\\EmployeeManagementAPI.csproj|solutionrelative:employeemanagementapi\\models\\employee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{051C8405-2026-48DB-8FFA-F4D614EB2B4F}|EmployeeManagementAPI\\EmployeeManagementAPI.csproj|d:\\employee management system\\employeemanagementapi\\employeemanagementapi\\models\\salaryhistory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{051C8405-2026-48DB-8FFA-F4D614EB2B4F}|EmployeeManagementAPI\\EmployeeManagementAPI.csproj|solutionrelative:employeemanagementapi\\models\\salaryhistory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{051C8405-2026-48DB-8FFA-F4D614EB2B4F}|EmployeeManagementAPI\\EmployeeManagementAPI.csproj|d:\\employee management system\\employeemanagementapi\\employeemanagementapi\\controllers\\employeescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{051C8405-2026-48DB-8FFA-F4D614EB2B4F}|EmployeeManagementAPI\\EmployeeManagementAPI.csproj|solutionrelative:employeemanagementapi\\controllers\\employeescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\Employee Management System\\EmployeeManagementAPI\\EmployeeManagementAPI\\Migrations\\20250904171359_AddSalaryHistoryTable.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:EmployeeManagementAPI\\Migrations\\20250904171359_AddSalaryHistoryTable.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{051C8405-2026-48DB-8FFA-F4D614EB2B4F}|EmployeeManagementAPI\\EmployeeManagementAPI.csproj|d:\\employee management system\\employeemanagementapi\\employeemanagementapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{051C8405-2026-48DB-8FFA-F4D614EB2B4F}|EmployeeManagementAPI\\EmployeeManagementAPI.csproj|solutionrelative:employeemanagementapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{051C8405-2026-48DB-8FFA-F4D614EB2B4F}|EmployeeManagementAPI\\EmployeeManagementAPI.csproj|d:\\employee management system\\employeemanagementapi\\employeemanagementapi\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{051C8405-2026-48DB-8FFA-F4D614EB2B4F}|EmployeeManagementAPI\\EmployeeManagementAPI.csproj|solutionrelative:employeemanagementapi\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{051C8405-2026-48DB-8FFA-F4D614EB2B4F}|EmployeeManagementAPI\\EmployeeManagementAPI.csproj|d:\\employee management system\\employeemanagementapi\\employeemanagementapi\\models\\usermodels.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{051C8405-2026-48DB-8FFA-F4D614EB2B4F}|EmployeeManagementAPI\\EmployeeManagementAPI.csproj|solutionrelative:employeemanagementapi\\models\\usermodels.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\Employee Management System\\EmployeeManagementAPI\\EmployeeManagementAPI\\Migrations\\20250902075026_InitialCreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:EmployeeManagementAPI\\Migrations\\20250902075026_InitialCreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\Employee Management System\\EmployeeManagementAPI\\EmployeeManagementAPI\\Migrations\\20250902072435_AddIdentityTables.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:EmployeeManagementAPI\\Migrations\\20250902072435_AddIdentityTables.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{051C8405-2026-48DB-8FFA-F4D614EB2B4F}|EmployeeManagementAPI\\EmployeeManagementAPI.csproj|d:\\employee management system\\employeemanagementapi\\employeemanagementapi\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{051C8405-2026-48DB-8FFA-F4D614EB2B4F}|EmployeeManagementAPI\\EmployeeManagementAPI.csproj|solutionrelative:employeemanagementapi\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{051C8405-2026-48DB-8FFA-F4D614EB2B4F}|EmployeeManagementAPI\\EmployeeManagementAPI.csproj|d:\\employee management system\\employeemanagementapi\\employeemanagementapi\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{051C8405-2026-48DB-8FFA-F4D614EB2B4F}|EmployeeManagementAPI\\EmployeeManagementAPI.csproj|solutionrelative:employeemanagementapi\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{051C8405-2026-48DB-8FFA-F4D614EB2B4F}|EmployeeManagementAPI\\EmployeeManagementAPI.csproj|d:\\employee management system\\employeemanagementapi\\employeemanagementapi\\employeemanagementapi.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{051C8405-2026-48DB-8FFA-F4D614EB2B4F}|EmployeeManagementAPI\\EmployeeManagementAPI.csproj|solutionrelative:employeemanagementapi\\employeemanagementapi.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{051C8405-2026-48DB-8FFA-F4D614EB2B4F}|EmployeeManagementAPI\\EmployeeManagementAPI.csproj|d:\\employee management system\\employeemanagementapi\\employeemanagementapi\\models\\department.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{051C8405-2026-48DB-8FFA-F4D614EB2B4F}|EmployeeManagementAPI\\EmployeeManagementAPI.csproj|solutionrelative:employeemanagementapi\\models\\department.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{051C8405-2026-48DB-8FFA-F4D614EB2B4F}|EmployeeManagementAPI\\EmployeeManagementAPI.csproj|d:\\employee management system\\employeemanagementapi\\employeemanagementapi\\migrations\\20250902193745_initialcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{051C8405-2026-48DB-8FFA-F4D614EB2B4F}|EmployeeManagementAPI\\EmployeeManagementAPI.csproj|solutionrelative:employeemanagementapi\\migrations\\20250902193745_initialcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{051C8405-2026-48DB-8FFA-F4D614EB2B4F}|EmployeeManagementAPI\\EmployeeManagementAPI.csproj|d:\\employee management system\\employeemanagementapi\\employeemanagementapi\\migrations\\20250904131135_addsalarygenderandattendance.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{051C8405-2026-48DB-8FFA-F4D614EB2B4F}|EmployeeManagementAPI\\EmployeeManagementAPI.csproj|solutionrelative:employeemanagementapi\\migrations\\20250904131135_addsalarygenderandattendance.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{051C8405-2026-48DB-8FFA-F4D614EB2B4F}|EmployeeManagementAPI\\EmployeeManagementAPI.csproj|d:\\employee management system\\employeemanagementapi\\employeemanagementapi\\migrations\\20250904153734_addtimestamptoattendance.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{051C8405-2026-48DB-8FFA-F4D614EB2B4F}|EmployeeManagementAPI\\EmployeeManagementAPI.csproj|solutionrelative:employeemanagementapi\\migrations\\20250904153734_addtimestamptoattendance.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "EmployeesController.cs",
+              "DocumentMoniker": "D:\\Employee Management System\\EmployeeManagementAPI\\EmployeeManagementAPI\\Controllers\\EmployeesController.cs",
+              "RelativeDocumentMoniker": "EmployeeManagementAPI\\Controllers\\EmployeesController.cs",
+              "ToolTip": "D:\\Employee Management System\\EmployeeManagementAPI\\EmployeeManagementAPI\\Controllers\\EmployeesController.cs",
+              "RelativeToolTip": "EmployeeManagementAPI\\Controllers\\EmployeesController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAA3AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-01T14:48:01.845Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "AnalyticsController.cs",
+              "DocumentMoniker": "D:\\Employee Management System\\EmployeeManagementAPI\\EmployeeManagementAPI\\Controllers\\AnalyticsController.cs",
+              "RelativeDocumentMoniker": "EmployeeManagementAPI\\Controllers\\AnalyticsController.cs",
+              "ToolTip": "D:\\Employee Management System\\EmployeeManagementAPI\\EmployeeManagementAPI\\Controllers\\AnalyticsController.cs",
+              "RelativeToolTip": "EmployeeManagementAPI\\Controllers\\AnalyticsController.cs",
+              "ViewState": "AgIAACgAAAAAAAAAAAAmwD4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-04T16:03:28.171Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ReportsController.cs",
+              "DocumentMoniker": "D:\\Employee Management System\\EmployeeManagementAPI\\EmployeeManagementAPI\\Controllers\\ReportsController.cs",
+              "RelativeDocumentMoniker": "EmployeeManagementAPI\\Controllers\\ReportsController.cs",
+              "ToolTip": "D:\\Employee Management System\\EmployeeManagementAPI\\EmployeeManagementAPI\\Controllers\\ReportsController.cs",
+              "RelativeToolTip": "EmployeeManagementAPI\\Controllers\\ReportsController.cs",
+              "ViewState": "AgIAABkAAAAAAAAAAAAQwBEAAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-04T12:34:16.463Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Attendance.cs",
+              "DocumentMoniker": "D:\\Employee Management System\\EmployeeManagementAPI\\EmployeeManagementAPI\\Models\\Attendance.cs",
+              "RelativeDocumentMoniker": "EmployeeManagementAPI\\Models\\Attendance.cs",
+              "ToolTip": "D:\\Employee Management System\\EmployeeManagementAPI\\EmployeeManagementAPI\\Models\\Attendance.cs",
+              "RelativeToolTip": "EmployeeManagementAPI\\Models\\Attendance.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAcwBYAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-04T13:07:01.502Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "AttendanceController.cs",
+              "DocumentMoniker": "D:\\Employee Management System\\EmployeeManagementAPI\\EmployeeManagementAPI\\Controllers\\AttendanceController.cs",
+              "RelativeDocumentMoniker": "EmployeeManagementAPI\\Controllers\\AttendanceController.cs",
+              "ToolTip": "D:\\Employee Management System\\EmployeeManagementAPI\\EmployeeManagementAPI\\Controllers\\AttendanceController.cs",
+              "RelativeToolTip": "EmployeeManagementAPI\\Controllers\\AttendanceController.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAAwIMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-04T14:40:03.887Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ApplicationDbContext.cs",
+              "DocumentMoniker": "D:\\Employee Management System\\EmployeeManagementAPI\\EmployeeManagementAPI\\Data\\ApplicationDbContext.cs",
+              "RelativeDocumentMoniker": "EmployeeManagementAPI\\Data\\ApplicationDbContext.cs",
+              "ToolTip": "D:\\Employee Management System\\EmployeeManagementAPI\\EmployeeManagementAPI\\Data\\ApplicationDbContext.cs",
+              "RelativeToolTip": "EmployeeManagementAPI\\Data\\ApplicationDbContext.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAwwBEAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-01T14:42:44.672Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Employee.cs",
+              "DocumentMoniker": "D:\\Employee Management System\\EmployeeManagementAPI\\EmployeeManagementAPI\\Models\\Employee.cs",
+              "RelativeDocumentMoniker": "EmployeeManagementAPI\\Models\\Employee.cs",
+              "ToolTip": "D:\\Employee Management System\\EmployeeManagementAPI\\EmployeeManagementAPI\\Models\\Employee.cs",
+              "RelativeToolTip": "EmployeeManagementAPI\\Models\\Employee.cs",
+              "ViewState": "AgIAABUAAAAAAAAAAAAswCUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-01T14:41:18.827Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "SalaryHistory.cs",
+              "DocumentMoniker": "D:\\Employee Management System\\EmployeeManagementAPI\\EmployeeManagementAPI\\Models\\SalaryHistory.cs",
+              "RelativeDocumentMoniker": "EmployeeManagementAPI\\Models\\SalaryHistory.cs",
+              "ToolTip": "D:\\Employee Management System\\EmployeeManagementAPI\\EmployeeManagementAPI\\Models\\SalaryHistory.cs",
+              "RelativeToolTip": "EmployeeManagementAPI\\Models\\SalaryHistory.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAUwBYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-04T16:51:21.611Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "20250904171359_AddSalaryHistoryTable.cs",
+              "DocumentMoniker": "D:\\Employee Management System\\EmployeeManagementAPI\\EmployeeManagementAPI\\Migrations\\20250904171359_AddSalaryHistoryTable.cs",
+              "RelativeDocumentMoniker": "EmployeeManagementAPI\\Migrations\\20250904171359_AddSalaryHistoryTable.cs",
+              "ToolTip": "D:\\Employee Management System\\EmployeeManagementAPI\\EmployeeManagementAPI\\Migrations\\20250904171359_AddSalaryHistoryTable.cs",
+              "RelativeToolTip": "EmployeeManagementAPI\\Migrations\\20250904171359_AddSalaryHistoryTable.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-04T17:13:59.557Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "20250904131135_AddSalaryGenderAndAttendance.cs",
+              "DocumentMoniker": "D:\\Employee Management System\\EmployeeManagementAPI\\EmployeeManagementAPI\\Migrations\\20250904131135_AddSalaryGenderAndAttendance.cs",
+              "RelativeDocumentMoniker": "EmployeeManagementAPI\\Migrations\\20250904131135_AddSalaryGenderAndAttendance.cs",
+              "ToolTip": "D:\\Employee Management System\\EmployeeManagementAPI\\EmployeeManagementAPI\\Migrations\\20250904131135_AddSalaryGenderAndAttendance.cs",
+              "RelativeToolTip": "EmployeeManagementAPI\\Migrations\\20250904131135_AddSalaryGenderAndAttendance.cs",
+              "ViewState": "AgIAADoAAAAAAAAAAAAQwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-04T13:11:35.606Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "20250904153734_AddTimestampToAttendance.cs",
+              "DocumentMoniker": "D:\\Employee Management System\\EmployeeManagementAPI\\EmployeeManagementAPI\\Migrations\\20250904153734_AddTimestampToAttendance.cs",
+              "RelativeDocumentMoniker": "EmployeeManagementAPI\\Migrations\\20250904153734_AddTimestampToAttendance.cs",
+              "ToolTip": "D:\\Employee Management System\\EmployeeManagementAPI\\EmployeeManagementAPI\\Migrations\\20250904153734_AddTimestampToAttendance.cs",
+              "RelativeToolTip": "EmployeeManagementAPI\\Migrations\\20250904153734_AddTimestampToAttendance.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-04T15:37:35.06Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "20250902072435_AddIdentityTables.cs",
+              "DocumentMoniker": "D:\\Employee Management System\\EmployeeManagementAPI\\EmployeeManagementAPI\\Migrations\\20250902072435_AddIdentityTables.cs",
+              "RelativeDocumentMoniker": "EmployeeManagementAPI\\Migrations\\20250902072435_AddIdentityTables.cs",
+              "ToolTip": "D:\\Employee Management System\\EmployeeManagementAPI\\EmployeeManagementAPI\\Migrations\\20250902072435_AddIdentityTables.cs",
+              "RelativeToolTip": "EmployeeManagementAPI\\Migrations\\20250902072435_AddIdentityTables.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-02T07:24:36.317Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "20250902075026_InitialCreate.cs",
+              "DocumentMoniker": "D:\\Employee Management System\\EmployeeManagementAPI\\EmployeeManagementAPI\\Migrations\\20250902075026_InitialCreate.cs",
+              "RelativeDocumentMoniker": "EmployeeManagementAPI\\Migrations\\20250902075026_InitialCreate.cs",
+              "ToolTip": "D:\\Employee Management System\\EmployeeManagementAPI\\EmployeeManagementAPI\\Migrations\\20250902075026_InitialCreate.cs",
+              "RelativeToolTip": "EmployeeManagementAPI\\Migrations\\20250902075026_InitialCreate.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-02T07:50:26.5Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "AuthController.cs",
+              "DocumentMoniker": "D:\\Employee Management System\\EmployeeManagementAPI\\EmployeeManagementAPI\\Controllers\\AuthController.cs",
+              "RelativeDocumentMoniker": "EmployeeManagementAPI\\Controllers\\AuthController.cs",
+              "ToolTip": "D:\\Employee Management System\\EmployeeManagementAPI\\EmployeeManagementAPI\\Controllers\\AuthController.cs",
+              "RelativeToolTip": "EmployeeManagementAPI\\Controllers\\AuthController.cs",
+              "ViewState": "AgIAAD8AAAAAAAAAAAAmwFIAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-02T19:28:24.298Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "20250902193745_InitialCreate.cs",
+              "DocumentMoniker": "D:\\Employee Management System\\EmployeeManagementAPI\\EmployeeManagementAPI\\Migrations\\20250902193745_InitialCreate.cs",
+              "RelativeDocumentMoniker": "EmployeeManagementAPI\\Migrations\\20250902193745_InitialCreate.cs",
+              "ToolTip": "D:\\Employee Management System\\EmployeeManagementAPI\\EmployeeManagementAPI\\Migrations\\20250902193745_InitialCreate.cs",
+              "RelativeToolTip": "EmployeeManagementAPI\\Migrations\\20250902193745_InitialCreate.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-02T19:37:45.538Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\Employee Management System\\EmployeeManagementAPI\\EmployeeManagementAPI\\Program.cs",
+              "RelativeDocumentMoniker": "EmployeeManagementAPI\\Program.cs",
+              "ToolTip": "D:\\Employee Management System\\EmployeeManagementAPI\\EmployeeManagementAPI\\Program.cs",
+              "RelativeToolTip": "EmployeeManagementAPI\\Program.cs",
+              "ViewState": "AgIAAGEAAAAAAAAAAADwv28AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-01T14:43:29.942Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "UserModels.cs",
+              "DocumentMoniker": "D:\\Employee Management System\\EmployeeManagementAPI\\EmployeeManagementAPI\\Models\\UserModels.cs",
+              "RelativeDocumentMoniker": "EmployeeManagementAPI\\Models\\UserModels.cs",
+              "ToolTip": "D:\\Employee Management System\\EmployeeManagementAPI\\EmployeeManagementAPI\\Models\\UserModels.cs",
+              "RelativeToolTip": "EmployeeManagementAPI\\Models\\UserModels.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-02T19:26:56.573Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "Department.cs",
+              "DocumentMoniker": "D:\\Employee Management System\\EmployeeManagementAPI\\EmployeeManagementAPI\\Models\\Department.cs",
+              "RelativeDocumentMoniker": "EmployeeManagementAPI\\Models\\Department.cs",
+              "ToolTip": "D:\\Employee Management System\\EmployeeManagementAPI\\EmployeeManagementAPI\\Models\\Department.cs",
+              "RelativeToolTip": "EmployeeManagementAPI\\Models\\Department.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-01T14:40:44.392Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "EmployeeManagementAPI.csproj",
+              "DocumentMoniker": "D:\\Employee Management System\\EmployeeManagementAPI\\EmployeeManagementAPI\\EmployeeManagementAPI.csproj",
+              "RelativeDocumentMoniker": "EmployeeManagementAPI\\EmployeeManagementAPI.csproj",
+              "ToolTip": "D:\\Employee Management System\\EmployeeManagementAPI\\EmployeeManagementAPI\\EmployeeManagementAPI.csproj",
+              "RelativeToolTip": "EmployeeManagementAPI\\EmployeeManagementAPI.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAABFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-09-01T14:39:21.895Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "D:\\Employee Management System\\EmployeeManagementAPI\\EmployeeManagementAPI\\appsettings.json",
+              "RelativeDocumentMoniker": "EmployeeManagementAPI\\appsettings.json",
+              "ToolTip": "D:\\Employee Management System\\EmployeeManagementAPI\\EmployeeManagementAPI\\appsettings.json",
+              "RelativeToolTip": "EmployeeManagementAPI\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-09-01T13:08:00.62Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "D:\\Employee Management System\\EmployeeManagementAPI\\EmployeeManagementAPI\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "EmployeeManagementAPI\\Properties\\launchSettings.json",
+              "ToolTip": "D:\\Employee Management System\\EmployeeManagementAPI\\EmployeeManagementAPI\\Properties\\launchSettings.json",
+              "RelativeToolTip": "EmployeeManagementAPI\\Properties\\launchSettings.json",
+              "ViewState": "AgIAABAAAAAAAAAAAAAiwCkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-09-01T15:56:35.774Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
